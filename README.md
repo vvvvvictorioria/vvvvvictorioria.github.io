@@ -1,6 +1,8 @@
 # Yimeng Wang · Marketing Portfolio
 
-Static personal site for GitHub Pages.
+Live site: https://vvvvvictorioria.github.io/
+
+GitHub: [vvvvvictorioria](https://github.com/vvvvvictorioria)
 
 Local preview:
 
