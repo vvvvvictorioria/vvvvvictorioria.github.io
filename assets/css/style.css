@@ -273,6 +273,10 @@ section {
   font-weight: 400;
 }
 
+.project-layout article a {
+  color: var(--rust);
+}
+
 .note {
   background: #efe4d6;
   border-left: 3px solid var(--rust);
