@@ -1,4 +1,4 @@
-# Yimeng Wang · Marketing Portfolio
+# Yimeng Wang
 
 Live site: https://vvvvvictorioria.github.io/
 
